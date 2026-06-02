@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ჯოკერი</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href=".//Styles.css">
+</head>
+<body>
+
+<h1>ჯოკერი</h1>
+<p class="subtitle">ქულების ჩამწერი</p>
+
+<div id="game-screen" class="game-screen">
+  <div class="rotate-hint" id="rotate-hint">📱 უკეთესი ხედვისთვის გადააბრუნე ტელეფონი ჰორიზონტალურად</div>
+  <div class="game-header">
+    <div class="game-status" id="game-status"></div>
+    <button class="reset-btn" id="reset-btn">გადატვირთვა</button>
+  </div>
+
+  <div id="game-over-banner" style="display: none;"></div>
+
+  <div class="game-layout">
+    <div class="pulkas-grid" id="pulkas-grid"></div>
+    <div class="input-panel" id="input-panel"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ჯოკერი</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href=".//Styles.css">
+</head>
+<body>
+
+<h1>ჯოკერი</h1>
+<p class="subtitle">ქულების ჩამწერი</p>
+
+<div id="setup-screen" class="setup-screen">
+  <div class="field-group">
+    <label class="field-label">მოთამაშეები</label>
+    <div class="player-inputs">
+      <input type="text" id="p1" placeholder="1. სახელი" maxlength="20">
+      <input type="text" id="p2" placeholder="2. სახელი" maxlength="20">
+      <input type="text" id="p3" placeholder="3. სახელი" maxlength="20">
+      <input type="text" id="p4" placeholder="4. სახელი" maxlength="20">
+    </div>
+  </div>
+
+  <div class="field-group">
+    <label class="field-label">რეჟიმი</label>
+    <div class="toggle-group" id="mode-group">
+      <button class="toggle-btn active" data-value="individual">ცალცალკე</button>
+      <button class="toggle-btn" data-value="pairs">წყვილებში</button>
+    </div>
+  </div>
+
+  <div class="field-group">
+    <label class="field-label">თამაშის ტიპი</label>
+    <div class="toggle-group" id="type-group">
+      <button class="toggle-btn active" data-value="classic">კლასიკური</button>
+      <button class="toggle-btn" data-value="nines">ცხრიანები</button>
+    </div>
+  </div>
+
+  <div class="field-group">
+    <label class="checkbox-row">
+      <input type="checkbox" id="last-erase">
+      <span>პრემიის შემთხვევაში ბოლო ქულის წაშლა ნებადართულია</span>
+    </label>
+  </div>
+
+  <div class="field-group">
+    <label class="checkbox-row">
+      <input type="checkbox" id="multiplier-enabled">
+      <span>გაორმაგება / გასამმაგება ნებადართულია (9-კარტიან დარიგებებში)</span>
+    </label>
+  </div>
+
+  <div class="field-group">
+    <label class="field-label">ხიშტი</label>
+    <div class="toggle-group" id="khishti-group">
+      <button class="toggle-btn active" data-value="200">200</button>
+      <button class="toggle-btn" data-value="500">500</button>
+      <button class="toggle-btn" data-value="mixed" id="khishti-mixed">200 / 500</button>
+    </div>
+  </div>
+
+  <button class="start-btn" id="start-btn">თამაშის დაწყება</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
